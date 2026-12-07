@@ -1,0 +1,268 @@
+.quality-page {
+  background: radial-gradient(ellipse at 50% 0, #fff9eb, #faecd1);
+  color: #27211e;
+}
+
+.quality-hero {
+  color: #fff;
+  background: linear-gradient(90deg, #69000650 0%, #69000688 35%, transparent 61%),
+    #78040b url('/images/quality-showcase-banner.png') center 64% / cover no-repeat;
+  border-bottom: 3px solid #e8a323;
+}
+
+.quality-hero-inner {
+  display: flex;
+  position: relative;
+  align-items: center;
+  width: min(88%, 1600px);
+  min-height: clamp(275px, 18vw, 350px);
+  margin-inline: auto;
+  padding: 30px 0;
+}
+
+.quality-hero-copy {
+  width: min(58%, 700px);
+}
+
+.quality-hero-copy h1 {
+  font: 900 clamp(32px, 3.2vw, 60px)/1.12 Merriweather, Georgia, serif;
+  text-wrap: balance;
+}
+
+.quality-hero-copy h1 span {
+  color: #ffc519;
+}
+
+.quality-hero-copy p {
+  font-size: clamp(15px, 1.3vw, 22px);
+  font-weight: 600;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.quality-hero-copy p span {
+  color: #ffce46;
+}
+
+.quality-hero-copy .quality-tagline {
+  font-family: Georgia, serif;
+  font-size: clamp(21px, 2vw, 35px);
+  font-weight: 400;
+}
+
+.quality-products-link {
+  margin-top: 16px;
+  border-radius: 16px;
+  background: #ffc519;
+  text-decoration: none;
+}
+
+.quality-seal {
+  position: absolute;
+  top: 22px;
+  left: 72%;
+  display: grid;
+  place-content: center;
+  width: clamp(72px, 7.8vw, 140px);
+  aspect-ratio: 1;
+  text-align: center;
+  font-size: clamp(13px, 1.6vw, 25px);
+  line-height: 1.15;
+  font-weight: 800;
+  color: #502b0b;
+  background: radial-gradient(circle at 35% 25%, #fff3a4, #ffbf35 78%);
+  border: 6px double #996109;
+  border-radius: 50%;
+  box-shadow: 0 6px 20px #360b0266;
+}
+
+.quality-content {
+  width: min(88%, 1540px);
+  margin-inline: auto;
+  padding: 25px 0 32px;
+}
+
+.quality-overview {
+  display: grid;
+  grid-template-columns: minmax(235px, 1.15fr) minmax(0, 2.6fr);
+  align-items: center;
+  gap: clamp(20px, 3vw, 42px);
+  margin-bottom: 24px;
+}
+
+.quality-benefits {
+  border-right: 1px solid #e5a744;
+  padding-right: 12px;
+}
+
+.quality-benefits h2 {
+  font: 800 clamp(22px, 2vw, 33px)/1.2 Merriweather, Georgia, serif;
+}
+
+.quality-benefits h2 span,
+.quality-process h3 {
+  color: #ab0e12;
+}
+
+.quality-benefits ul,
+.quality-highlights {
+  list-style: none;
+  padding: 0;
+}
+
+.quality-benefits ul {
+  display: grid;
+  gap: 7px;
+  margin: 14px 0 0;
+}
+
+.quality-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(13px, 1.15vw, 18px);
+  font-weight: 500;
+}
+
+.quality-benefits li svg {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  padding: 3px;
+  color: #fff;
+  background: #ba1014;
+  border-radius: 50%;
+}
+
+.quality-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  gap: clamp(8px, 1.5vw, 22px);
+}
+
+.quality-highlights li,
+.quality-process {
+  border: 1px solid #f0e3cd;
+  border-radius: 16px;
+  background: #fffefa;
+  box-shadow: 0 4px 10px #61402318;
+}
+
+.quality-highlights li {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 8px;
+  min-height: clamp(104px, 9.5vw, 145px);
+  padding: 10px 6px;
+  font-size: clamp(12px, 1.27vw, 19px);
+  font-weight: 650;
+  text-align: center;
+  line-height: 1.18;
+}
+
+.quality-highlights svg {
+  color: #ba1014;
+  width: clamp(25px, 3vw, 43px);
+}
+
+.quality-processes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.quality-process {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+}
+
+.quality-process-detail {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.25vw, 18px);
+  padding: 8px;
+}
+
+.quality-process-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: clamp(38px, 4vw, 62px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: #fff;
+  background: #b80f13;
+}
+
+.quality-process-icon svg {
+  width: 53%;
+}
+
+.quality-process h3 {
+  font: 800 clamp(15px, 1.42vw, 24px)/1.25 Merriweather, Georgia, serif;
+}
+
+.quality-process p {
+  margin-top: 6px;
+  font-size: clamp(12px, 0.95vw, 15px);
+  line-height: 1.4;
+}
+
+.quality-process img {
+  width: 100%;
+  height: clamp(90px, 8vw, 128px);
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media (max-width: 900px) {
+  .quality-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .quality-benefits {
+    border-right: 0;
+  }
+
+  .quality-benefits ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .quality-processes {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .quality-hero {
+    background: linear-gradient(0deg, #79040b 0%, #79040b 47%, #79040b00 78%),
+      #79040b url('/images/quality-showcase-banner.png') 79% top / auto 220px no-repeat;
+  }
+
+  .quality-hero-inner {
+    padding-top: 152px;
+  }
+
+  .quality-hero-copy {
+    width: 100%;
+  }
+
+  .quality-hero-copy h1 {
+    text-wrap: wrap;
+  }
+
+  .quality-seal {
+    right: 0;
+    left: auto;
+    top: 12px;
+  }
+
+  .quality-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

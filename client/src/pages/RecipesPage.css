@@ -1,0 +1,207 @@
+.recipe-showcase {
+  padding-bottom: 26px;
+  color: #29201e;
+  background: radial-gradient(ellipse at bottom, #fff3e0, #fffdfa 58%);
+}
+
+.recipe-showcase-header {
+  padding: 12px 16px 28px;
+  text-align: center;
+  border-radius: 0 0 50% 50% / 0 0 24% 24%;
+  background:
+    radial-gradient(ellipse at 50% 28%, #fffafa 3%, transparent 52%),
+    linear-gradient(140deg, #ffd5d6, transparent 36%),
+    linear-gradient(220deg, #ffb6b9, #ffe0e0 56%, #ffc1c4);
+}
+
+.recipe-header-emblem {
+  width: min(100%, 600px);
+  margin: 0 auto 3px;
+  color: #c20820;
+}
+
+.recipe-header-emblem,
+.recipe-signoff {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.recipe-header-emblem::before,
+.recipe-header-emblem::after,
+.recipe-signoff::before,
+.recipe-signoff::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  border-radius: 50px;
+  background: linear-gradient(to right, transparent, #d40920);
+}
+
+.recipe-header-emblem::after,
+.recipe-signoff::after {
+  transform: scaleX(-1);
+}
+
+.recipe-showcase-header h1 {
+  color: #8a0911;
+  font: 900 clamp(35px, 3.4vw, 60px)/1.15 Merriweather, Georgia, serif;
+}
+
+.recipe-showcase-header h1 span {
+  color: #c20b21;
+}
+
+.recipe-showcase-header p {
+  margin-top: 8px;
+  font: italic 600 clamp(17px, 1.7vw, 27px)/1.4 Georgia, serif;
+}
+
+.recipe-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(14px, 1.65vw, 28px);
+  width: min(96%, 1700px);
+  margin: 17px auto 0;
+}
+
+.recipe-showcase-card {
+  min-width: 0;
+  padding: 4px;
+  border: 1px solid #f5e4d1;
+  border-radius: 18px;
+  box-shadow: 0 3px 12px #78481e26;
+  background: #fff;
+  overflow: hidden;
+}
+
+.recipe-showcase-photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 13px;
+}
+
+.recipe-showcase-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2;
+  object-fit: cover;
+}
+
+.recipe-showcase-content {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(12px, 1.25vw, 21px);
+  font: 500 clamp(15px, 1.15vw, 19px)/1.35 Georgia, serif;
+  background: linear-gradient(#fff, #fcf8f0);
+}
+
+.recipe-showcase-title,
+.recipe-showcase-title span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #ae0718;
+}
+
+.recipe-showcase-title {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.recipe-showcase-title h2 {
+  font: 900 clamp(23px, 2vw, 36px)/1.2 Merriweather, Georgia, serif;
+}
+
+.recipe-showcase-title span {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.recipe-showcase-content .recipe-ingredient {
+  font-weight: 700;
+  margin: 6px 0 9px;
+}
+
+.recipe-method {
+  margin-top: 13px;
+}
+
+.recipe-method summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 18px;
+  list-style: none;
+  cursor: pointer;
+  border-radius: 28px;
+  background: linear-gradient(#cb0520, #9f050e);
+  color: #fff;
+  font-weight: 700;
+}
+
+.recipe-method summary::-webkit-details-marker,
+.recipe-close-label,
+.recipe-method[open] .recipe-read-label {
+  display: none;
+}
+
+.recipe-method[open] .recipe-close-label {
+  display: inline;
+}
+
+.recipe-method[open] svg {
+  transform: rotate(-90deg);
+}
+
+.recipe-method p {
+  margin-top: 10px;
+}
+
+.recipe-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.recipe-corner-wheat {
+  position: absolute;
+  right: -6px;
+  bottom: -13px;
+  z-index: -1;
+  width: 100px;
+  height: 100px;
+  stroke: #e9ae43;
+  stroke-width: 1;
+  opacity: .24;
+}
+
+.recipe-signoff {
+  width: min(92%, 800px);
+  margin: 20px auto 0;
+  color: #a80718;
+  text-align: center;
+  font: italic 700 clamp(14px, 1.35vw, 22px) Georgia, serif;
+}
+
+.recipe-signoff svg {
+  color: #d89119;
+  flex: none;
+}
+
+@media (max-width: 760px) {
+  .recipe-showcase-grid {
+    grid-template-columns: 1fr;
+    width: min(92%, 520px);
+  }
+
+  .recipe-signoff {
+    gap: 6px;
+  }
+}
